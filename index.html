@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>智枢引擎 | Nexus Engine Code</title>
+    <meta name="description" content="智枢引擎 - 下一代 AI 编程引擎，开源、本地优先、高效智能" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+    <!-- ====== NAV ====== -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-inner">
+            <a href="#" class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">智枢引擎</span>
+                <span class="logo-sub">NEXUS ENGINE CODE</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero">首页</a></li>
+                <li><a href="#features">特性</a></li>
+                <li><a href="#products">产品</a></li>
+                <li><a href="#architecture">架构</a></li>
+                <li><a href="#vision">愿景</a></li>
+                <li><a href="#team">团队</a></li>
+                <li><a href="#contact">联系</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ====== HERO ====== -->
+    <section class="hero" id="hero">
+        <div class="hero-bg"></div>
+        <div class="container hero-content">
+            <div class="hero-badge">🚀 开源 · 本地优先 · AI 原生</div>
+            <h1 class="hero-title">
+                重新定义<br />
+                <span class="gradient-text">AI 编程体验</span>
+            </h1>
+            <p class="hero-desc">
+                智枢引擎（Nexus Engine Code）—— 对标 Claude Code + Codex 的完整 AI 编程产品。<br />
+                本地运行，隐私安全，免费开源。
+            </p>
+            <div class="hero-actions">
+                <a href="#features" class="btn btn-primary">了解详情</a>
+                <a href="#" class="btn btn-secondary" onclick="copyInstall()" id="installBtn">
+                    <code>npm install -g nexus-engine</code>
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-num" data-target="17500">17,500+</span>
+                    <span class="stat-label">代码行数</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-num" data-target="260">260+</span>
+                    <span class="stat-label">内置工具</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-num" data-target="12">12</span>
+                    <span class="stat-label">核心模块</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-num">100%</span>
+                    <span class="stat-label">本地运行</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== FEATURES ====== -->
+    <section class="section features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">核心能力</span>
+                <h2>为什么选择智枢引擎</h2>
+                <p>不止是代码助手，是完整的 AI 编程操作系统</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>本地优先</h3>
+                    <p>所有计算在本地完成，代码永不离开你的机器。无需担心数据泄露或隐私问题。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🧠</div>
+                    <h3>多模型支持</h3>
+                    <p>支持 DeepSeek、GPT-4、Claude 等主流模型，智能路由，自动故障转移。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>安全沙箱</h3>
+                    <p>内置沙箱执行引擎，所有代码运行在隔离环境，权限控制精细到每个工具调用。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔧</div>
+                    <h3>260+ 工具</h3>
+                    <p>文件系统、Git、Shell、数据库、容器、网络、AI 等全方位工具链覆盖。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>智能规划</h3>
+                    <p>任务分解、子代理协作、自动验证恢复。Plan → Execute → Observe → Verify → Recover。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📦</div>
+                    <h3>完全开源</h3>
+                    <p>MIT 协议，社区驱动。你可以自由使用、修改、分发，不受任何商业限制。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== PRODUCTS ====== -->
+    <section class="section products" id="products">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">产品矩阵</span>
+                <h2>全方位覆盖你所需</h2>
+                <p>从终端到桌面到 IDE，无缝切换</p>
+            </div>
+            <div class="products-grid">
+                <div class="product-card primary">
+                    <div class="product-label">旗舰</div>
+                    <div class="product-icon">💻</div>
+                    <h3>CLI</h3>
+                    <p>终端原生的 AI 编程助手。类似 Claude Code 的命令行体验，效率至上。</p>
+                    <ul class="product-features">
+                        <li>✓ 智能对话式编程</li>
+                        <li>✓ 工具链完整覆盖</li>
+                        <li>✓ 一键部署脚本</li>
+                    </ul>
+                </div>
+                <div class="product-card">
+                    <div class="product-label">桌面</div>
+                    <div class="product-icon">🖥️</div>
+                    <h3>Desktop App</h3>
+                    <p>Electron 桌面应用，7 面板 GUI，可视化操作。</p>
+                    <ul class="product-features">
+                        <li>✓ 文件浏览器</li>
+                        <li>✓ AI 对话面板</li>
+                        <li>✓ 内置终端</li>
+                    </ul>
+                </div>
+                <div class="product-card">
+                    <div class="product-label">IDE</div>
+                    <div class="product-icon">📝</div>
+                    <h3>VS Code 插件</h3>
+                    <p>在 VS Code 中无缝集成智枢引擎能力。</p>
+                    <ul class="product-features">
+                        <li>✓ 8 个集成命令</li>
+                        <li>✓ 3 个 Tree View</li>
+                        <li>✓ WebView 聊天</li>
+                    </ul>
+                </div>
+                <div class="product-card">
+                    <div class="product-label">平台</div>
+                    <div class="product-icon">🌐</div>
+                    <h3>Web 控制台</h3>
+                    <p>浏览器访问，随时随地编程。</p>
+                    <ul class="product-features">
+                        <li>✓ 多设备访问</li>
+                        <li>✓ 团队协作</li>
+                        <li>✓ 审计日志</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== ARCHITECTURE ====== -->
+    <section class="section architecture" id="architecture">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">技术架构</span>
+                <h2>模块化 · 可扩展 · 企业级</h2>
+                <p>16 个核心包 + 4 个应用入口，清晰分层</p>
+            </div>
+            <div class="arch-diagram">
+                <div class="arch-layer arch-apps">
+                    <span class="arch-label">应用层</span>
+                    <div class="arch-items">
+                        <span class="arch-item">CLI</span>
+                        <span class="arch-item">Desktop</span>
+                        <span class="arch-item">VS Code</span>
+                        <span class="arch-item">Web Console</span>
+                    </div>
+                </div>
+                <div class="arch-arrow">⬇</div>
+                <div class="arch-layer arch-core">
+                    <span class="arch-label">核心引擎</span>
+                    <div class="arch-items">
+                        <span class="arch-item">Agent</span>
+                        <span class="arch-item">Task</span>
+                        <span class="arch-item">Tools</span>
+                        <span class="arch-item">LLM</span>
+                    </div>
+                </div>
+                <div class="arch-arrow">⬇</div>
+                <div class="arch-layer arch-infra">
+                    <span class="arch-label">基础设施</span>
+                    <div class="arch-items">
+                        <span class="arch-item">Sandbox</span>
+                        <span class="arch-item">Safety</span>
+                        <span class="arch-item">Storage</span>
+                        <span class="arch-item">Memory</span>
+                        <span class="arch-item">MCP</span>
+                        <span class="arch-item">Context</span>
+                        <span class="arch-item">Edit</span>
+                        <span class="arch-item">Platform</span>
+                    </div>
+                </div>
+            </div>
+            <div class="arch-tech-stack">
+                <h3>技术栈</h3>
+                <div class="tech-tags">
+                    <span class="tech-tag">TypeScript</span>
+                    <span class="tech-tag">Node.js</span>
+                    <span class="tech-tag">Electron</span>
+                    <span class="tech-tag">React</span>
+                    <span class="tech-tag">MCP</span>
+                    <span class="tech-tag">JSON-RPC</span>
+                    <span class="tech-tag">Monorepo</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== VISION ====== -->
+    <section class="section vision" id="vision">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">发展愿景</span>
+                <h2>我们的路线图</h2>
+                <p>从 17,500 行代码开始，走向 15 万行级别的完整生态系统</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item done">
+                    <div class="tl-marker">✅</div>
+                    <div class="tl-content">
+                        <h3>MVP 完成</h3>
+                        <span class="tl-date">2026 Q2</span>
+                        <p>12 个核心切片全部完成，CLI 正常运行，260+ 工具可用。</p>
+                    </div>
+                </div>
+                <div class="timeline-item current">
+                    <div class="tl-marker">🚧</div>
+                    <div class="tl-content">
+                        <h3>完整正式版</h3>
+                        <span class="tl-date">2026 Q3</span>
+                        <p>文档体系完善，测试覆盖补齐，Agent 端到端联调优化，Windows 兼容。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="tl-marker">🔮</div>
+                    <div class="tl-content">
+                        <h3>长期全形态版</h3>
+                        <span class="tl-date">2026 Q4+</span>
+                        <p>Desktop App 完善，MCP 生态工具接入与市场，JetBrains 插件，企业级审计面板。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== TEAM ====== -->
+    <section class="section team" id="team">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">团队</span>
+                <h2>一群人，一件事</h2>
+                <p>我们相信 AI 编程的未来应该是开放、安全、强大的</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-card">
+                    <div class="team-avatar">
+                        <span class="avatar-letter">F</span>
+                    </div>
+                    <h3>创始人</h3>
+                    <span class="team-role">产品愿景 · 架构设计</span>
+                    <p>智枢引擎的创立者，推动 AI 编程工具普惠化。</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-avatar">
+                        <span class="avatar-letter" style="background: linear-gradient(135deg,#667eea,#764ba2);">🦞</span>
+                    </div>
+                    <h3>智枢引擎总经理</h3>
+                    <span class="team-role">产品规划 · 技术决策</span>
+                    <p>负责公司产品规划、团队管理、技术决策。</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-avatar">
+                        <span class="avatar-letter" style="background: linear-gradient(135deg,#f093fb,#f5576c);">C</span>
+                    </div>
+                    <h3>核心贡献者</h3>
+                    <span class="team-role">社区 · 开源</span>
+                    <p>来自全球的开发者们，共同构建开源生态。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== CONTACT ====== -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">联系我们</span>
+                <h2>一起塑造 AI 编程的未来</h2>
+                <p>开源项目 · 欢迎贡献 · 期待合作</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">🐙</div>
+                    <h3>GitHub</h3>
+                    <p>关注我们的开源仓库</p>
+                    <a href="https://github.com/siinaiiovalle-droid/engine-code" class="contact-link" target="_blank">github.com/siinaiiovalle-droid/engine-code</a>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">📧</div>
+                    <h3>邮件</h3>
+                    <p>商务合作与反馈</p>
+                    <a href="mailto:hello@nexusengine.dev" class="contact-link">hello@nexusengine.dev</a>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">💬</div>
+                    <h3>社区</h3>
+                    <p>加入我们的社区</p>
+                    <a href="#" class="contact-link">Discord 社区 (即将开放)</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== FOOTER ====== -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">智枢引擎</span>
+                <p>Nexus Engine Code — 开源 AI 编程引擎</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-col">
+                    <h4>产品</h4>
+                    <a href="#features">特性</a>
+                    <a href="#products">产品</a>
+                    <a href="#architecture">架构</a>
+                </div>
+                <div class="footer-col">
+                    <h4>资源</h4>
+                    <a href="#">文档</a>
+                    <a href="#">GitHub</a>
+                    <a href="#">API 参考</a>
+                </div>
+                <div class="footer-col">
+                    <h4>公司</h4>
+                    <a href="#team">团队</a>
+                    <a href="#vision">愿景</a>
+                    <a href="#contact">联系</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 智枢引擎 (Nexus Engine Code). MIT License. 开源 · 自由 · 强大</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ====== INSTALL TOAST ====== -->
+    <div class="toast" id="toast">已复制安装命令</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
